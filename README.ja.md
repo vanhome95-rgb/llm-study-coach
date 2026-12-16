@@ -2,7 +2,7 @@
 
 # LLM Study Coach
 
-[![一緒に LLM を学ぼう。Python が初めてでも大丈夫。](docs/try-ja.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
+[![一緒に LLM を学ぼう。Python が初めてでも大丈夫。](https://raw.githubusercontent.com/vanhome95-rgb/llm-study-coach/main/docs/try-ja.svg?v=guided-1)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
 
 **[日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [Try it in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
@@ -16,7 +16,7 @@
 >
 > ChatGPT でログインして AI コーチに最初のメッセージを送ると、1人分の枠を使います。ログインや最初のレベルチェックだけでは枠を使いません。
 >
-> **体験版での API 利用は2026年12月29日 00:00までです。** 無料クレジットは同日16:22に失効します。いずれも日本時間（UTC+9）です。体験版専用の API キーの有効期限も12月29日で、時刻は表示されていません。利用上限に達した場合は、その時点で終了します。 返信時間を確保するため、新しいメッセージの受付は終了の1分前までです。
+> **体験版での API 利用は2026年12月29日 00:00までです。** 無料クレジットは同日16:22に失効します。いずれも日本時間（UTC+9）です。体験版専用の API キーの有効期限も12月29日で、時刻は表示されていません。利用上限に達した場合は、その時点で終了します。返信時間を確保するため、新しいメッセージの受付は終了の1分前までです。
 
 人数と期間の制限はウェブ体験版だけです。[自分の Codex にインストール](#インストール)して学習を続けられます。
 
