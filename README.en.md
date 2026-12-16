@@ -2,11 +2,11 @@ Guide　[中文](README.md) · [日本語](README.ja.md) · English
 
 # LLM Study Coach
 
-[![Can a filter with 99% accuracy still miss spam? Try two questions.](docs/try-en.svg)](https://vanhome95-rgb.github.io/llm-study-coach/?lang=en)
+[![Why are the dogs meowing too? Try the 1-minute lab](docs/try-en.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
-**[▶ Try the one-minute lesson](https://vanhome95-rgb.github.io/llm-study-coach/?lang=en)** · [中文试学](https://vanhome95-rgb.github.io/llm-study-coach/?lang=zh) · [日本語で試す](https://vanhome95-rgb.github.io/llm-study-coach/?lang=ja)
+**[▶ Try the one-minute lesson](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
 
-Try two questions in your browser without installing anything. The demo doesn’t save your answers.
+Train a tiny language model in your browser. Why does training it on more dog sentences change what the cats say? Start without an account. Sign in with ChatGPT to ask the AI coach up to three questions a day, while places last.
 
 Learn how language models work by building small projects in Codex. Start with a few lines of Python and work up to training and testing your own model. As you get more comfortable, the coach gives fewer hints. You decide what to try and how to check your work.
 

@@ -2,11 +2,11 @@
 
 # LLM Study Coach · 大模型学习教练
 
-[![准确率 99%，就一定拦住了垃圾邮件吗？点这里试试两道题。](docs/try-zh.svg)](https://vanhome95-rgb.github.io/llm-study-coach/?lang=zh)
+[![为什么小狗也在喵喵叫？ 一分钟互动试学](docs/try-zh.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)
 
-**[▶ 一分钟试学](https://vanhome95-rgb.github.io/llm-study-coach/?lang=zh)** · [日本語で試す](https://vanhome95-rgb.github.io/llm-study-coach/?lang=ja) · [Try in English](https://vanhome95-rgb.github.io/llm-study-coach/?lang=en)
+**[▶ 一分钟试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)** · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja) · [Try in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
-两道题，打开浏览器就能做。无需安装，答题记录不会保存。
+亲手训练一个小语言模型，看看为什么给小狗多练几次，连小猫的叫声也跟着变了。直接打开就能玩。用 ChatGPT 登录后，每天可问 AI 教练 3 次，名额有限。
 
 **一个好的 AI 教练，应该让你越来越不需要它。**
 

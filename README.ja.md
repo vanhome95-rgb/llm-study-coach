@@ -2,11 +2,11 @@
 
 # LLM Study Coach
 
-[![正解率が99%でも、迷惑メールを見逃すことはある？ 2問に挑戦してみましょう。](docs/try-ja.svg)](https://vanhome95-rgb.github.io/llm-study-coach/?lang=ja)
+[![どうしてイヌまで「ニャー」？ 1分で試してみる](docs/try-ja.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
 
-**[▶ 1分で試す（日本語）](https://vanhome95-rgb.github.io/llm-study-coach/?lang=ja)** · [中文试学](https://vanhome95-rgb.github.io/llm-study-coach/?lang=zh) · [Try in English](https://vanhome95-rgb.github.io/llm-study-coach/?lang=en)
+**[▶ 1分で試す（日本語）](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [Try in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
-インストールせずに、ブラウザで2問試せます。回答は保存されません。
+小さな言語モデルをブラウザで動かしてみましょう。イヌの文を多く学習させると、なぜネコの鳴き声まで変わるのでしょうか。ChatGPT でログインすると、AIコーチに1日3回まで質問できます。1日の利用人数には上限があります。
 
 Codex で大規模言語モデル（LLM）の仕組みを学ぶスキルです。Python の小さな課題から始め、慣れてきたら自分で手順を考え、コードを書いて結果を確かめます。コーチは少しずつヒントを減らしますが、答えはいつでも聞けます。
 
