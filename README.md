@@ -2,17 +2,25 @@
 
 # LLM Study Coach · 大模型学习教练
 
-[![能让满分小狐狸答错一题吗？ 一分钟挑战](docs/try-zh.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)
+[![跟我一起学大模型。没写过 Python 也可以开始。](docs/try-zh.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)
 
-**[▶ 一分钟试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)** · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja) · [Try in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
+**[在线试一试](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)** · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja) · [Try it in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
-“谁在追谁？”小狐狸连对三题。它真的读懂了吗？选一句改一改，或自己出题，找出它走的捷径。接下来，试着用不超过三个例子教它，看它能不能答对新题。
+我是个还在学大模型的普通人。刚开始，光是看懂代码就得先补点 Python。我把自己一路上用的学习方法做成了这个 Codex Skill。以后学到新东西，或是发现哪一步容易卡住，我都会接着改。
 
-不用登录就能玩。用 ChatGPT 登录后，AI 教练会根据你的尝试主动给出提示，每天最多 3 次，名额有限。
+**没写过 Python 也能开始。** 先说说你想做什么、能花多少时间，编程和数学学到了哪儿。再看一小段代码，在对话框里说说你猜的结果。答一句“我还看不懂”也可以，教练会从这里带你起步，一步步学到自己训练和测试小模型。
+
+在聊天框里输入「我猜」，就可以接着写。灰色提示只帮你起个头，按 Tab 接受，按 Esc 忽略。
+
+> **首批共 10 人，每人累计最多使用 5 美元的 OpenAI API 额度。** 费用由我的免费赠额承担，你不用付款，也不用提供 API 密钥。
+>
+> 先做基础诊断。用 ChatGPT 登录后，第一次向 AI 教练发送消息才占名额。只登录或做诊断不占名额。
+>
+> **网页试学于 2026 年 12 月 29 日 00:00 停止调用 API。** 本期赠额在当天 16:22 到期，均为东京时间（UTC+9）。试学专用 API 密钥的到期日也是 12 月 29 日，平台未显示具体时刻。额度用完会提前停止。 为留出回复时间，提前 1 分钟停止接收新消息。
+
+名额和时限只适用于网页试学。你也可以[安装到自己的 Codex](#怎么开始)，按自己的节奏学下去。
 
 **一个好的 AI 教练，应该让你越来越不需要它。**
-
-这是一个给 Codex 用的学习助手。你可以从几行 Python 开始，一步步学会训练和测试自己的语言模型。刚开始，教练会用小例子带你做。等你熟悉了，它会减少提示，让你自己想办法、写代码、找错误。
 
 ## 和 Jane Street 的 Socratic Tutor 有什么不同？
 
