@@ -2,15 +2,23 @@ Guide　[中文](README.md) · [日本語](README.ja.md) · English
 
 # LLM Study Coach
 
-[![Can you stump the fox? Try it in a minute](docs/try-en.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
+[![Learn LLMs with me. New to Python? Start here.](docs/try-en.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
-**[▶ Try the one-minute lesson](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
+**[Try a lesson](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
 
-The fox got “Who’s chasing whom?” right three times. Did it understand the sentences or find a shortcut? Change a suggested sentence or write your own to trip it up. Then teach it with up to three examples and see how it does on a new test.
+I’m still learning how large language models work. Early on, I had to go back and learn some Python just to follow the code. I turned my study routine into this Codex skill. I’ll keep updating it as I learn what helps me get unstuck.
 
-No account needed. Sign in with ChatGPT and the AI coach will offer tips as you play, up to three times a day while spots last.
+**Never written Python? You can start here.** Tell the coach what you want to build, how much time you have, and how comfortable you are with code and math. Then try predicting what a line of Python will print. If the code is unfamiliar, just say so in the chat. The coach will start with the basics you need and help you work toward training and testing a small model on your own.
 
-Learn how language models work by building small projects in Codex. Start with a few lines of Python and work up to training and testing your own model. As you get more comfortable, the coach gives fewer hints. You decide what to try and how to check your work.
+Type your prediction in the chat box. If you see a gray suggestion, press Tab to use it or Esc to dismiss it. It only suggests how to start.
+
+> **This first group has 10 spots, with up to US$5 in OpenAI API usage per person for the entire trial.** My free credits cover the cost. You don’t need to pay or provide an API key.
+>
+> Sign in with ChatGPT and send your first message to the AI coach to take a spot. Signing in or completing the initial skills check alone won’t take one.
+>
+> **Trial API access ends at 00:00 on December 29, 2026.** The free credits expire at 16:22 that day. Both times are in Tokyo time (UTC+9). The trial API key also expires on December 29, with no exact time listed. Access ends earlier if the budget runs out. New messages close one minute earlier to allow time for replies.
+
+These limits apply only to the web trial. You can [install the skill in your own Codex workspace](#start-your-first-lesson) and keep going.
 
 ## How does this differ from Jane Street’s Socratic Tutor?
 
