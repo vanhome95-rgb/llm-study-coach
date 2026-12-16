@@ -2,15 +2,23 @@
 
 # LLM Study Coach
 
-[![満点のキツネが間違う文、作れる？ 1分チャレンジ](docs/try-ja.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
+[![一緒に LLM を学ぼう。Python が初めてでも大丈夫。](docs/try-ja.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
 
-**[▶ 1分で試す（日本語）](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [Try in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
+**[日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [Try it in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
-「追いかけているのはどっち？」キツネは3問とも正解。本当に文の意味がわかっているのでしょうか。例文を変えたり、自分で文を作ったりして、答え方のクセを探してみましょう。次はキツネに教える番です。例文は3つまで。初めて見る問題にも正解できるでしょうか。
+僕もまだ、大規模言語モデル（LLM）を勉強している途中です。最初はコードを読むために、Python の基礎に戻ることもありました。自分の勉強の進め方を Codex のスキルにまとめたのが、このプロジェクトです。これからも自分で使いながら、少しずつ改良していきます。
 
-ログインなしで遊べます。ChatGPT でログインすると、試した内容に合わせてAIコーチがヒントをくれます（1日3回まで、先着順）。
+**Python が初めてでも大丈夫です。** まず、作りたいもの、勉強に使える時間、プログラミングや数学の経験を教えてください。次に、短いコードを見て、何が表示されるかチャットで予想してみましょう。「まだ読めない」と答えても大丈夫。必要なところから始めて、少しずつ自分で小さな言語モデルを学習させ、テストできるようになるのが目標です。
 
-Codex で大規模言語モデル（LLM）の仕組みを学ぶスキルです。Python の小さな課題から始め、慣れてきたら自分で手順を考え、コードを書いて結果を確かめます。コーチは少しずつヒントを減らしますが、答えはいつでも聞けます。
+チャット欄に自分の予想を書いてみてください。灰色の候補は書き出しのヒントです。Tab で入力、Esc で非表示にできます。
+
+> **今回は先着10人。OpenAI API の利用は1人あたり合計5米ドル分までです。** 僕が無料で受け取ったクレジットを使うので、支払いや API キーの入力は不要です。
+>
+> ChatGPT でログインして AI コーチに最初のメッセージを送ると、1人分の枠を使います。ログインや最初のレベルチェックだけでは枠を使いません。
+>
+> **体験版での API 利用は2026年12月29日 00:00までです。** 無料クレジットは同日16:22に失効します。いずれも日本時間（UTC+9）です。体験版専用の API キーの有効期限も12月29日で、時刻は表示されていません。利用上限に達した場合は、その時点で終了します。 返信時間を確保するため、新しいメッセージの受付は終了の1分前までです。
+
+人数と期間の制限はウェブ体験版だけです。[自分の Codex にインストール](#インストール)して学習を続けられます。
 
 ## Jane Street の Socratic Tutor と何が違う？
 
