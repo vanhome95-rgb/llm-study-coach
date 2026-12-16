@@ -2,7 +2,7 @@
 
 # LLM Study Coach · 大模型学习教练
 
-[![跟我一起学大模型。没写过 Python 也可以开始。](docs/try-zh.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)
+[![跟我一起学大模型。没写过 Python 也可以开始。](docs/try-zh.svg?v=guided-1)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)
 
 **[在线试一试](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)** · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja) · [Try it in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
