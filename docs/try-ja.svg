@@ -1,67 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="270" viewBox="0 0 1104 270" role="img" aria-labelledby="banner-title" lang="ja">
-<title id="banner-title">満点のキツネが間違う文、作れる？ 1分チャレンジ</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="292" viewBox="0 0 1152 292" lang="ja" role="img" aria-labelledby="title desc">
+<title id="title">一緒に LLM を学ぼう</title>
+<desc id="desc">Python が初めてでも大丈夫。 試してみる · y にはどの数字が入る？</desc>
 <defs>
- <pattern width="24" height="24" id="banner-dots" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.35" fill="#bcecd1" opacity=".28"/></pattern>
- <clipPath id="banner-round"><rect width="1104" height="270" rx="24"/></clipPath>
+ <linearGradient id="canvas" x1="0" x2="1" y1="0" y2="0.2">
+  <stop stop-color="#fbfcfe"/><stop offset="1" stop-color="#edf4ff"/>
+ </linearGradient>
 </defs>
-<g clip-path="url(#banner-round)">
- <rect width="1104" height="270" fill="#083f38"/>
- <path fill="#11584e" d="M685 270C782 192 759 75 934 0H1104V270Z"/>
- <path fill="url(#banner-dots)" d="M728 0H1104V270H680Q743 144 728 0Z"/>
- <circle cx="928" cy="157" r="137" fill="#beeed6"/>
- <g transform="translate(788 11) scale(1.17)"><g fill="none" stroke="#163F38" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
-  <ellipse fill="#0B6557" opacity=".15" stroke="none" cx="120" cy="195" rx="94" ry="9"/>
-  <path fill="#F98638" d="M93 186C31 204 8 161 14 115Q27 129 46 130Q81 127 93 162Z"/>
-  <path fill="#D76431" stroke="none" d="M26 163Q49 184 80 165L90 185Q46 196 26 163Z"/>
-  <path fill="#FFF5DC" d="M14 115Q27 129 46 130L55 130L46 142L36 140L36 152L24 149L18 158Q10 139 14 115Z"/>
-  <path fill="#F78B39" d="M76 186Q62 180 66 161Q69 131 90 114H154Q176 133 180 165Q181 183 167 188Z"/>
-  <path fill="#FFF2D2" stroke="none" d="M87 182Q79 143 103 121H139Q162 143 158 182Z"/>
-  <path fill="#AF5333" d="M70 186Q69 176 85 175Q103 173 104 186Q105 196 86 196Q70 195 70 186ZM140 186Q140 173 158 175Q174 176 174 186Q173 196 157 196Q140 196 140 186Z"/>
-  <g transform="rotate(-4 120 82)">
-    <path fill="#FF9844" d="M58 71Q46 46 54 14Q56 7 63 10Q85 20 97 37L111 34L107 26Q117 24 126 33L135 26L135 35L145 37Q160 18 182 10Q189 7 190 16Q196 41 184 71Q196 77 202 88L190 91L197 98Q180 128 122 131Q68 131 45 100L53 92L41 89Q47 77 58 71Z"/>
-    <g stroke="none">
-      <path fill="#974332" d="M53 35Q53 18 56 13Q57 10 62 12L79 22L66 23L66 30L59 29ZM168 22L183 12Q187 11 188 16L190 35L182 29L176 31L177 24Z"/>
-      <path fill="#F37058" d="M65 63Q59 47 64 30Q80 36 88 43Q73 50 65 63ZM177 63Q184 41 180 30Q164 37 156 44Q171 50 177 63Z"/>
-      <path fill="#FFF4DA" d="M45 88Q61 72 90 83Q117 95 122 92Q134 92 153 83Q180 72 199 87L187 91L194 98Q172 129 122 129Q70 128 48 100L56 91Z"/>
-      <path fill="#FFF8E7" d="M90 94Q120 87 152 94Q168 103 162 116Q125 136 81 116Q77 102 90 94Z"/>
-      <ellipse fill="#FF9A82" cx="77" cy="93" rx="12" ry="6"/>
-      <ellipse fill="#FF9A82" cx="164" cy="93" rx="12" ry="6"/>
-      <path fill="#163F38" d="M111 88C111 82 131 82 131 88Q128 96 121 96Q114 96 111 88Z"/>
-      <ellipse cx="118" cy="87" rx="3" ry="1.5" fill="white" opacity=".7"/>
-      <ellipse cx="92" cy="75" rx="8" ry="10" fill="#163F38"/>
-      <circle cx="94" cy="71" r="2.9" fill="white"/>
-      <circle cx="89" cy="79" r="1.5" fill="white"/>
-    </g>
-    <path stroke="#FFF3DA" stroke-width="5.8" d="M83 55L91 53M148 53L155 55"/>
-    <path stroke-width="5.5" d="M142 78Q151 66 161 77"/>
-    <path fill="#F58773" stroke-width="3.3" d="M109 103Q119 98 132 103Q129 117 121 117Q112 116 109 103Z"/>
-    <path fill="#FFF8E7" stroke-width="3.7" d="M121 94V98M103 98Q110 108 121 98Q132 108 140 97"/>
-  </g>
-  <g transform="rotate(7 124 155)">
-    <rect x="72" y="124" width="105" height="66" rx="7" fill="#FFFEF7"/>
-    <path stroke="#A6CFC7" stroke-width="3.5" d="M88 136H100M88 177H102"/>
-    <path stroke="#099574" stroke-width="4.6" d="M152 139L158 145L166 134"/>
-    <g stroke="#EA5140" stroke-width="5.9" transform="translate(12 -2) skewX(-5)">
-      <path d="M94 152L101 145V168"/>
-      <ellipse cx="118" cy="156" rx="8" ry="12.3"/>
-      <ellipse cx="141" cy="156" rx="8" ry="12.3"/>
-      <path d="M113 179Q132 173 151 174" stroke-width="4.4"/>
-    </g>
-  </g>
-  <path fill="#F48637" d="M63 161C53 149 68 132 82 139C95 146 78 170 63 161ZM181 172C197 162 184 143 170 148C154 153 166 178 181 172Z"/>
-  <path stroke-width="3" d="M77 145L72 151M171 155L175 161"/>
-  <g fill="#FFCA4B" stroke-width="3">
-    <path d="M24 40Q26 53 37 55Q26 57 24 70Q22 57 11 55Q22 53 24 40Z"/>
-    <path d="M214 112Q216 125 228 127Q216 129 214 142Q212 129 200 127Q212 125 214 112Z"/>
-  </g>
-  <path stroke="#129A81" stroke-width="4.6" d="M210 51L220 42M215 63L228 62"/>
-</g></g>
- <g font-family="'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP', sans-serif" font-weight="bold">
-  <text x="52" y="58" fill="#a9ecd1" font-size="26">ここまで3問正解。4問目はあなたが出題！</text>
-  <text x="50" y="132" fill="#fffef7" font-size="41">満点のキツネが間違う文、作れる？</text>
-  <rect x="50" y="171" width="260" height="63" rx="31.5" fill="#e0f9a9"/>
-  <path d="M80 191L99 202.5L80 214Z" fill="#083f38"/>
-  <text x="114" y="212" fill="#083f38" font-size="26">1分チャレンジ</text>
+<rect x="1" y="1" width="1150" height="290" rx="27" fill="url(#canvas)" stroke="#d6dfed" stroke-width="2"/>
+<g font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK JP', system-ui, sans-serif">
+ <text x="48" y="93" fill="#152033" font-size="50" letter-spacing="-1" font-weight="700">一緒に LLM を学ぼう</text>
+ <text x="50" y="146" fill="#405069" font-size="30" font-weight="500">Python が初めてでも大丈夫。</text>
+ <rect x="49" y="185" width="220" height="65" rx="18" fill="#1660cd"/>
+ <g transform="translate(72 202)" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7 3h17q5 0 5 5v11q0 5-5 5H13l-9 6v-7q-2-1-2-5V8q0-5 5-5Z"/>
+  <path d="M9 11h13M9 16h8"/>
  </g>
+ <text x="179" text-anchor="middle" y="227" fill="white" font-size="28" font-weight="650">試してみる</text>
+</g>
+<g transform="translate(607 24)">
+ <rect y="5" width="510" height="244" rx="19" fill="#c5d7ef" opacity=".42"/>
+ <rect x="1" y="1" width="508" height="242" rx="18" fill="white" stroke="#cad7e8" stroke-width="2"/>
+ <path d="M1 51h508M1 184h508" stroke="#e1e7ef" stroke-width="2"/>
+ <g fill="none" stroke="#2466c1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+  <path d="M33 19l-8 7 8 7m15-14 8 7-8 7M43 16l-5 20"/>
+ </g>
+ <g font-family="Menlo, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#1e2d41" font-size="25" font-weight="500">
+  <text x="71" y="34" fill="#546477" font-size="22">lesson.py</text>
+  <text x="25" y="89">tokens = [<tspan fill="#185dc7">11, 24, 36, 58</tspan>]</text>
+  <text x="25" y="126">x = tokens[<tspan fill="#7133b2">:-1</tspan>]</text>
+  <text x="25" y="163">y = tokens[<tspan fill="#7133b2">1:</tspan>]</text>
+ </g>
+ <g transform="translate(28 202)" stroke-width="3" stroke-linecap="round" fill="none">
+  <circle cx="11" cy="11" r="12" fill="#1860c9" stroke="#1860c9"/>
+  <path d="M7 8q1-4 5-3c5 1 4 6-1 7v1" stroke="white" stroke-width="2.2"/>
+  <circle cx="11" cy="17.5" r="1.35" fill="white"/>
+ </g>
+ <text x="67" y="222" font-size="26" fill="#1e385d" font-weight="600" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK JP', system-ui, sans-serif">y にはどの数字が入る？</text>
 </g>
 </svg>
