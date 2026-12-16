@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="234" viewBox="0 0 1104 234" role="img" aria-labelledby="title" lang="ja">
+<title id="title">正解率99%でも、迷惑メールを見逃す？ 1分で試してみる</title>
+<defs>
+  <pattern width="29" height="29" id="dots" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#98d4ad" opacity=".33"/></pattern>
+  <clipPath id="round"><rect width="1104" height="234" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect width="1104" height="234" fill="#093f38"/>
+<path d="M728 234 Q778 68 931 34 Q1032 5 1104 -15V234" fill="#105449"/>
+<path d="M675 0h429v234H741z" fill="url(#dots)"/>
+<path d="M650 182c120 54 244-35 161-72-80-35-64 74 70 35M1020 112c75-7 93-49 125-75" fill="none" stroke="#a2d1aa" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 11"/>
+<g transform="translate(923,127) rotate(-13)" stroke="#062e2a" stroke-linejoin="round" stroke-width="4">
+<rect x="-94" y="-60" width="192" height="130" rx="12" fill="#072f2a" transform="translate(6,6)"/>
+<rect x="-94" y="-60" width="192" height="130" rx="12" fill="#ffb575"/>
+<path d="M-90 65 0-9 94 65" fill="#ffce92"/>
+<path d="M-93-48Q-95-60-79-60H84Q99-60 97-48L13 18Q2 27-10 18Z" fill="#ffdfaa"/>
+</g>
+<g transform="translate(1012 60) rotate(10)"><circle r="36" fill="#e3f5b0" stroke="#062e2a" stroke-width="4"/><path d="M-10-10C-9-22 13-22 11-9Q11-4 4 0Q0 2 0 7" stroke="#093f38" stroke-width="6" fill="none" stroke-linecap="round"/><circle cy="18" r="3.5" fill="#093f38"/></g>
+<path d="M789 29v26M776 42h26M1042 176v16M1034 184h16" stroke="#ebf9b4" stroke-linecap="round" stroke-width="4"/>
+<g font-family="Arial, 'Hiragino Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<text x="48" y="86" font-size="34" font-weight="bold" fill="#fffef7">正解率99%でも、迷惑メールを見逃す？</text>
+<rect x="47" y="123" width="270" height="68" rx="34" fill="#e3f5b0"/>
+<path d="M79 146l19 11-19 11z" fill="#093f38"/>
+<text x="112" y="166" font-size="25" font-weight="bold" fill="#093f38">1分で試してみる</text>
+</g></g></svg>
