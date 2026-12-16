@@ -1,18 +1,34 @@
-[中文](README.md) · 日本語 · [English](README.en.md)
+使い方　[中文](README.md) · 日本語 · [English](README.en.md)
 
 # LLM Study Coach
+
+[![正解率が99%でも、迷惑メールを見逃すことはある？ 2問に挑戦してみましょう。](docs/try-ja.svg)](https://vanhome95-rgb.github.io/llm-study-coach/?lang=ja)
+
+**[▶ 1分で試す（日本語）](https://vanhome95-rgb.github.io/llm-study-coach/?lang=ja)** · [中文试学](https://vanhome95-rgb.github.io/llm-study-coach/?lang=zh) · [Try in English](https://vanhome95-rgb.github.io/llm-study-coach/?lang=en)
+
+インストールせずに、ブラウザで2問試せます。回答は保存されません。
 
 Codex で大規模言語モデル（LLM）の仕組みを学ぶスキルです。Python の小さな課題から始め、慣れてきたら自分で手順を考え、コードを書いて結果を確かめます。コーチは少しずつヒントを減らしますが、答えはいつでも聞けます。
 
 ## インストール
 
-次の一行をコピーして Codex のチャットに送ってください。
+どちらか一つの方法を選んでください。同名のスキルがある場合は、上書きする前にバージョンを確認してください。
+
+**Codex を使う場合**　次の一行をコピーして Codex のチャットに送ってください。
 
 ```text
 $skill-installer https://github.com/vanhome95-rgb/llm-study-coach/tree/main/llm-study-coach から llm-study-coach をインストールしてください。同名のスキルがあれば上書きせずに教えてください。
 ```
 
-学習用のフォルダで新しいチャットを開いてください。初期設定は中国語なので、最初に日本語での説明を頼みます。
+**[skills.sh](https://skills.sh/) を使う場合**　Node.js と `npx` が必要です。ターミナルで学習プロジェクトのルートフォルダに移動し、次のコマンドを実行してください。
+
+```sh
+npx skills add vanhome95-rgb/llm-study-coach --skill llm-study-coach -a codex
+```
+
+## 最初のレッスン
+
+Codex で学習用のフォルダを開き、新しいチャットを始めます。初期設定は中国語なので、最初に日本語での説明を頼みます。
 
 ```text
 $llm-study-coach 日本語で教えてください。Python は初めてです。小さな課題を一つ出してください。

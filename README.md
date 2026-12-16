@@ -1,6 +1,12 @@
-中文 · [日本語](README.ja.md) · [English](README.en.md)
+使用说明　中文 · [日本語](README.ja.md) · [English](README.en.md)
 
 # LLM Study Coach · 大模型学习教练
+
+[![准确率 99%，就一定拦住了垃圾邮件吗？点这里试试两道题。](docs/try-zh.svg)](https://vanhome95-rgb.github.io/llm-study-coach/?lang=zh)
+
+**[▶ 一分钟试学](https://vanhome95-rgb.github.io/llm-study-coach/?lang=zh)** · [日本語で試す](https://vanhome95-rgb.github.io/llm-study-coach/?lang=ja) · [Try in English](https://vanhome95-rgb.github.io/llm-study-coach/?lang=en)
+
+两道题，打开浏览器就能做。无需安装，答题记录不会保存。
 
 **一个好的 AI 教练，应该让你越来越不需要它。**
 
@@ -8,26 +14,34 @@
 
 ## 怎么开始？
 
-**1. 安装。** 复制下面这行，发到 Codex 对话里。
+**1. 选一种方式安装。** 已有同名技能时，请先核对版本，避免覆盖。
+
+**用 Codex 安装**　复制下面这行，发到 Codex 对话里。
 
 ```text
 $skill-installer 请从 https://github.com/vanhome95-rgb/llm-study-coach/tree/main/llm-study-coach 安装 llm-study-coach。如果已有同名技能，请保留原版并告诉我。
 ```
 
-**2. 上第一课。** 用 Codex 打开一个学习文件夹，新建对话，试着这样说。
+**用 [skills.sh](https://skills.sh/) 安装**　需要 Node.js 和 `npx`。在终端进入学习项目的根目录，运行下面的命令。
+
+```sh
+npx skills add vanhome95-rgb/llm-study-coach --skill llm-study-coach -a codex
+```
+
+<details>
+<summary>想手动安装？</summary>
+
+下载 [ZIP 文件](https://github.com/vanhome95-rgb/llm-study-coach/archive/refs/heads/main.zip) 并解压。找到里面含有 `SKILL.md` 的 [llm-study-coach 文件夹](llm-study-coach/)，把整个文件夹放到学习项目的 `.agents/skills/` 下。[查看 Codex 的说明](https://developers.openai.com/codex/skills/)
+
+</details>
+
+**2. 上第一课。** 用 Codex 打开学习项目的文件夹，新建对话，试着这样说。
 
 ```text
 $llm-study-coach 我会一点 Python，想自己训练一个小语言模型。先给我一个小任务，看看我能做到哪一步。
 ```
 
 **3. 下次接着学。** 打开同一个文件夹，发送 `$llm-study-coach 继续`。如果找不到技能，试着重启 Codex。
-
-<details>
-<summary>想手动安装？</summary>
-
-下载 [ZIP 文件](https://github.com/vanhome95-rgb/llm-study-coach/archive/refs/heads/main.zip) 并解压。找到里面含有 `SKILL.md` 的 [llm-study-coach 文件夹](llm-study-coach/)，把整个文件夹放到学习项目的 `.agents/skills/` 下。两种安装方法选一种即可。已有同名技能时先核对版本，避免覆盖。[查看 Codex 的说明](https://developers.openai.com/codex/skills/)
-
-</details>
 
 ## 上课时是什么样？
 

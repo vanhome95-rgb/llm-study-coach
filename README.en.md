@@ -1,18 +1,32 @@
-[中文](README.md) · [日本語](README.ja.md) · English
+Guide　[中文](README.md) · [日本語](README.ja.md) · English
 
 # LLM Study Coach
+
+[![Can a filter with 99% accuracy still miss spam? Try two questions.](docs/try-en.svg)](https://vanhome95-rgb.github.io/llm-study-coach/?lang=en)
+
+**[▶ Try the one-minute lesson](https://vanhome95-rgb.github.io/llm-study-coach/?lang=en)** · [中文试学](https://vanhome95-rgb.github.io/llm-study-coach/?lang=zh) · [日本語で試す](https://vanhome95-rgb.github.io/llm-study-coach/?lang=ja)
+
+Try two questions in your browser without installing anything. The demo doesn’t save your answers.
 
 Learn how language models work by building small projects in Codex. Start with a few lines of Python and work up to training and testing your own model. As you get more comfortable, the coach gives fewer hints. You decide what to try and how to check your work.
 
 ## Start your first lesson
 
-**1. Install the skill.** Paste this line into a Codex chat.
+**1. Choose one installation method.** If you already have a skill with this name, check the version before replacing it.
+
+**In Codex**, paste this line into a chat.
 
 ```text
 $skill-installer Install llm-study-coach from https://github.com/vanhome95-rgb/llm-study-coach/tree/main/llm-study-coach. If a skill with that name already exists, tell me and leave it in place.
 ```
 
-**2. Pick a folder for your lessons.** Open it in Codex and start a new chat. The coach defaults to Chinese, so ask for English.
+**With [skills.sh](https://skills.sh/)**, you’ll need Node.js and `npx`. Open a terminal in the root folder of your study project and run this command.
+
+```sh
+npx skills add vanhome95-rgb/llm-study-coach --skill llm-study-coach -a codex
+```
+
+**2. Start a lesson.** Open your study folder in Codex and start a new chat. The coach defaults to Chinese, so ask for English.
 
 ```text
 $llm-study-coach Teach me in English. I know a little Python and want to train a small language model. Give me one short task to start with.
