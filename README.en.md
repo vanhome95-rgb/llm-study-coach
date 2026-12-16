@@ -2,13 +2,27 @@ Guide　[中文](README.md) · [日本語](README.ja.md) · English
 
 # LLM Study Coach
 
-[![Why are the dogs meowing too? Try the 1-minute lab](docs/try-en.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
+[![Can you stump the fox? Try it in a minute](docs/try-en.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
 **[▶ Try the one-minute lesson](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
 
-Train a tiny language model in your browser. Why does training it on more dog sentences change what the cats say? Start without an account. Sign in with ChatGPT to ask the AI coach up to three questions a day, while places last.
+The fox got “Who’s chasing whom?” right three times. Did it understand the sentences or find a shortcut? Change a suggested sentence or write your own to trip it up. Then teach it with up to three examples and see how it does on a new test.
+
+No account needed. Sign in with ChatGPT and the AI coach will offer tips as you play, up to three times a day while spots last.
 
 Learn how language models work by building small projects in Codex. Start with a few lines of Python and work up to training and testing your own model. As you get more comfortable, the coach gives fewer hints. You decide what to try and how to check your work.
+
+## How does this differ from Jane Street’s Socratic Tutor?
+
+[Jane Street’s Socratic Tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md) teaches a subject of your choice. It uses one question at a time, spaced review and a final assessment to track what you’ve mastered.
+
+**LLM Study Coach follows the language model project you want to finish.** By default, it answers side questions and brings you back to your last unfinished decision before the lesson drifts.
+
+> **You**　Can neural networks memorize things too?
+>
+> **Coach**　Yes. They can memorize examples they’ve seen. For the test you were designing, which sentences will you keep out of training?
+
+Say “prioritize the project” to keep moving or “let’s go deeper” to explore a detour. The coach keeps your place.
 
 ## Start your first lesson
 

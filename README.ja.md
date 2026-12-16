@@ -2,13 +2,27 @@
 
 # LLM Study Coach
 
-[![どうしてイヌまで「ニャー」？ 1分で試してみる](docs/try-ja.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
+[![満点のキツネが間違う文、作れる？ 1分チャレンジ](docs/try-ja.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
 
 **[▶ 1分で試す（日本語）](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [Try in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
-小さな言語モデルをブラウザで動かしてみましょう。イヌの文を多く学習させると、なぜネコの鳴き声まで変わるのでしょうか。ChatGPT でログインすると、AIコーチに1日3回まで質問できます。1日の利用人数には上限があります。
+「追いかけているのはどっち？」キツネは3問とも正解。本当に文の意味がわかっているのでしょうか。例文を変えたり、自分で文を作ったりして、答え方のクセを探してみましょう。次はキツネに教える番です。例文は3つまで。初めて見る問題にも正解できるでしょうか。
+
+ログインなしで遊べます。ChatGPT でログインすると、試した内容に合わせてAIコーチがヒントをくれます（1日3回まで、先着順）。
 
 Codex で大規模言語モデル（LLM）の仕組みを学ぶスキルです。Python の小さな課題から始め、慣れてきたら自分で手順を考え、コードを書いて結果を確かめます。コーチは少しずつヒントを減らしますが、答えはいつでも聞けます。
+
+## Jane Street の Socratic Tutor と何が違う？
+
+[Jane Street の Socratic Tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md) は、いろいろな分野で使えます。一問ずつ問いかけ、復習とテストで理解度を確かめます。
+
+**LLM Study Coach は、あなたが作りたい言語モデルを中心に進めます。** 途中で別の疑問が出たら、まずそれに答えます。標準の設定では、話が広がりすぎないように、コーチの方から作業の続きに戻ります。
+
+> **あなた**　ニューラルネットも丸暗記するの？
+>
+> **コーチ**　するよ。見た例だけを覚えてしまうこともある。さっきのテストに戻ろう。どの文を学習に使わずに残しておく？
+
+先に完成させたいときは「作業を優先して」、じっくり考えたいときは「ここを深掘りしたい」と伝えてください。どこまで進んだかはコーチが覚えておきます。
 
 ## インストール
 

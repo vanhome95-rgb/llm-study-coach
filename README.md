@@ -2,15 +2,29 @@
 
 # LLM Study Coach · 大模型学习教练
 
-[![为什么小狗也在喵喵叫？ 一分钟互动试学](docs/try-zh.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)
+[![能让满分小狐狸答错一题吗？ 一分钟挑战](docs/try-zh.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)
 
 **[▶ 一分钟试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)** · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja) · [Try in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
-亲手训练一个小语言模型，看看为什么给小狗多练几次，连小猫的叫声也跟着变了。直接打开就能玩。用 ChatGPT 登录后，每天可问 AI 教练 3 次，名额有限。
+“谁在追谁？”小狐狸连对三题。它真的读懂了吗？选一句改一改，或自己出题，找出它走的捷径。接下来，试着用不超过三个例子教它，看它能不能答对新题。
+
+不用登录就能玩。用 ChatGPT 登录后，AI 教练会根据你的尝试主动给出提示，每天最多 3 次，名额有限。
 
 **一个好的 AI 教练，应该让你越来越不需要它。**
 
 这是一个给 Codex 用的学习助手。你可以从几行 Python 开始，一步步学会训练和测试自己的语言模型。刚开始，教练会用小例子带你做。等你熟悉了，它会减少提示，让你自己想办法、写代码、找错误。
+
+## 和 Jane Street 的 Socratic Tutor 有什么不同？
+
+[Jane Street 的 Socratic Tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md) 可以教不同主题，靠逐题追问、复习和考核检查你掌握了哪些技能。
+
+**LLM Study Coach 围绕你想做成的大模型项目来教。** 为了避免越聊越远，默认会先答你的插问，再主动带你回到刚才没做完的那一步。你不用提醒它“回到主线”。
+
+> **你**　神经网络也会死记硬背吗？
+>
+> **教练**　会，它也可能只记住见过的例子。回到你刚才的测试，你会留哪几句话不让模型提前看？
+
+想先做完项目，可以说“主线优先”。想顺着一个问题钻下去，就说“深入理解”，教练会记住你停在哪儿。
 
 ## 怎么开始？
 
