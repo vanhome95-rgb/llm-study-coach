@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1104" height="234" viewBox="0 0 1104 234" role="img" aria-labelledby="title" lang="en">
-<title id="title">99% accurate. Did it catch the spam? Try the 1-minute lesson</title>
+<title id="title">Why are the dogs meowing too? Try the 1-minute lab</title>
 <defs>
   <pattern width="29" height="29" id="dots" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#98d4ad" opacity=".33"/></pattern>
   <clipPath id="round"><rect width="1104" height="234" rx="22"/></clipPath>
@@ -8,18 +8,51 @@
 <rect width="1104" height="234" fill="#093f38"/>
 <path d="M728 234 Q778 68 931 34 Q1032 5 1104 -15V234" fill="#105449"/>
 <path d="M675 0h429v234H741z" fill="url(#dots)"/>
-<path d="M650 182c120 54 244-35 161-72-80-35-64 74 70 35M1020 112c75-7 93-49 125-75" fill="none" stroke="#a2d1aa" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 11"/>
-<g transform="translate(923,127) rotate(-13)" stroke="#062e2a" stroke-linejoin="round" stroke-width="4">
-<rect x="-94" y="-60" width="192" height="130" rx="12" fill="#072f2a" transform="translate(6,6)"/>
-<rect x="-94" y="-60" width="192" height="130" rx="12" fill="#ffb575"/>
-<path d="M-90 65 0-9 94 65" fill="#ffce92"/>
-<path d="M-93-48Q-95-60-79-60H84Q99-60 97-48L13 18Q2 27-10 18Z" fill="#ffdfaa"/>
-</g>
-<g transform="translate(1012 60) rotate(10)"><circle r="36" fill="#e3f5b0" stroke="#062e2a" stroke-width="4"/><path d="M-10-10C-9-22 13-22 11-9Q11-4 4 0Q0 2 0 7" stroke="#093f38" stroke-width="6" fill="none" stroke-linecap="round"/><circle cy="18" r="3.5" fill="#093f38"/></g>
-<path d="M789 29v26M776 42h26M1042 176v16M1034 184h16" stroke="#ebf9b4" stroke-linecap="round" stroke-width="4"/>
-<g font-family="Arial, 'Hiragino Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif">
-<text x="48" y="86" font-size="37" font-weight="bold" fill="#fffef7">99% accurate. Did it catch the spam?</text>
+<g transform="translate(741,57) rotate(-8 70 64) scale(1.65)">
+  <g stroke="#163F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#FFD4A0" d="M13 34Q10 18 13 9Q15 4 21 8L34 19Q44 16 54 19L67 8Q73 4 75 9Q78 18 75 34Q80 42 78 51C76 65 61 72 44 72S12 65 10 51Q8 42 13 34Z"/>
+    <g stroke="none">
+      <path fill="#EF906E" d="M18 30L17 14L29 23Q22 25 18 30ZM70 30L71 14L59 23Q66 25 70 30Z"/>
+      <path fill="#EAA364" d="M33 21L39 20Q40 37 33 21ZM41 19H47Q44 41 41 19ZM49 20L55 21Q48 37 49 20Z"/>
+      <path fill="#FFF3DC" d="M17 59Q25 51 31 51C37 51 37 45 44 45S51 51 57 51Q63 51 71 59Q63 70 44 70T17 59Z"/>
+      <path fill="#FA987B" d="M20 49a5 3 0 1 0 10 0a5 3 0 1 0-10 0M58 49a5 3 0 1 0 10 0a5 3 0 1 0-10 0"/>
+      <g fill="#163F38">
+        <ellipse cx="30" cy="41" rx="3.6" ry="4.7"/>
+        <ellipse cx="58" cy="41" rx="3.6" ry="4.7"/>
+        <path d="M40 48Q44 46 48 48Q48 50 44 53Q40 50 40 48Z"/>
+      </g>
+      <g fill="white">
+        <circle cx="31" cy="39.4" r="1.1"/>
+        <circle cx="59" cy="39.4" r="1.1"/>
+      </g>
+    </g>
+    <path stroke-width="2.5" d="M44 51V54M35 54Q39 60 44 54Q49 60 53 54M18 49L3 46M18 54L5 57M70 49L85 46M70 54L83 57"/>
+  </g>
+</g><g transform="translate(912,53) rotate(8 70 64) scale(1.7)">
+  <g stroke="#163F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#CC8956" d="M31 16Q15 11 8 28C4 38 0 52 8 57Q14 61 24 52L31 16ZM57 16Q73 11 80 28C84 38 88 52 80 57Q74 61 64 52L57 16Z"/>
+    <path fill="#FFF0CF" d="M18 36C20 21 28 14 39 14L35 9Q42 7 47 13L52 9L53 15C64 17 69 24 70 36L74 48C79 64 61 71 44 71S9 64 14 48Z"/>
+    <g stroke="none">
+      <path fill="#EAB178" d="M56 17Q67 20 68 36L71 45C69 49 65 51 59 51C52 51 47 46 47 38Q47 25 56 17Z"/>
+      <path fill="#FFFBED" d="M23 62C24 54 30 47 37 46Q44 42 51 46C58 47 64 54 65 62Q61 69 44 69T23 62Z"/>
+      <path fill="#F19C7E" d="M20 49a4.5 3 0 1 0 9 0a4.5 3 0 1 0-9 0M59 49a4.5 3 0 1 0 9 0a4.5 3 0 1 0-9 0"/>
+      <g fill="#163F38">
+        <ellipse cx="30" cy="39" rx="3.6" ry="4.7"/>
+        <ellipse cx="58" cy="39" rx="3.6" ry="4.7"/>
+        <path d="M37 47C37 42 51 42 51 47Q51 51 44 54Q37 51 37 47Z"/>
+      </g>
+      <g fill="white">
+        <circle cx="31" cy="37.4" r="1.1"/>
+        <circle cx="59" cy="37.4" r="1.1"/>
+        <ellipse cx="42" cy="46" rx="2" ry="1"/>
+      </g>
+    </g>
+    <path stroke-width="2.5" fill="#F49584" d="M38 57V61C38 70 50 70 50 61V57L44 55Z"/>
+    <path stroke-width="2.5" d="M44 52V55M33 54Q38 61 44 55Q50 61 55 54"/>
+  </g>
+</g><path d="M905 18v27M892 31h26M724 147v20M714 157h20" stroke="#e8f9bd" stroke-width="5" stroke-linecap="round"/><g font-family="Arial, 'Hiragino Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<text x="48" y="86" font-size="37" font-weight="bold" fill="#fffef7">Why are the dogs meowing too?</text>
 <rect x="47" y="123" width="342" height="68" rx="34" fill="#e3f5b0"/>
 <path d="M79 146l19 11-19 11z" fill="#093f38"/>
-<text x="112" y="166" font-size="24" font-weight="bold" fill="#093f38">Try the 1-minute lesson</text>
+<text x="112" y="166" font-size="24" font-weight="bold" fill="#093f38">Try the 1-minute lab</text>
 </g></g></svg>
