@@ -1,0 +1,35 @@
+name: 学习教练反馈
+description: 分享使用体验、报告问题或提出改进建议。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的反馈可能公开。** 举例请只用虚构数据。请勿粘贴真实对话、学习档案、个人信息、本机路径、密钥或私有代码。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 你想分享什么？
+      options:
+        - 使用体验
+        - 遇到的问题
+        - 改进建议
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 你的反馈
+      description: 哪一步对你有帮助，或哪里让你卡住了？如果希望教练换个做法，也请说说你的想法。
+      placeholder: 我照着示例改对了代码，教练却记成了独立完成。我希望下次换组数据再试一次。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 怎样重现这个情况？（选填）
+      description: 用虚构的小例子描述操作步骤、给教练的指令和实际结果。知道版本或安装方式的话，也可以写上。
+  - type: input
+    id: preferences
+    attributes:
+      label: 与此情况有关的学习偏好（选填）
+      placeholder: 例如，每次只给一条提示，先让我自己写代码。
