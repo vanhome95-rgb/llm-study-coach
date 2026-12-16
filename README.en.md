@@ -2,7 +2,7 @@ Guide　[中文](README.md) · [日本語](README.ja.md) · English
 
 # LLM Study Coach
 
-[![Learn LLMs with me. New to Python? Start here.](docs/try-en.svg)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
+[![Learn LLMs with me. New to Python? Start here.](https://raw.githubusercontent.com/vanhome95-rgb/llm-study-coach/main/docs/try-en.svg?v=guided-1)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
 **[Try a lesson](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)** · [中文试学](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh) · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja)
 
