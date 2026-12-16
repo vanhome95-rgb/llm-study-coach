@@ -2,7 +2,7 @@
 
 # LLM Study Coach · 大模型学习教练
 
-[![跟我一起学大模型。没写过 Python 也可以开始。](docs/try-zh.svg?v=guided-1)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)
+[![跟我一起学大模型。没写过 Python 也可以开始。](https://raw.githubusercontent.com/vanhome95-rgb/llm-study-coach/main/docs/try-zh.svg?v=guided-1)](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)
 
 **[在线试一试](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=zh)** · [日本語で試す](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=ja) · [Try it in English](https://llm-study-coach-lab.vanhome95.chatgpt.site/?lang=en)
 
@@ -10,13 +10,13 @@
 
 **没写过 Python 也能开始。** 先说说你想做什么、能花多少时间，编程和数学学到了哪儿。再看一小段代码，在对话框里说说你猜的结果。答一句“我还看不懂”也可以，教练会从这里带你起步，一步步学到自己训练和测试小模型。
 
-在聊天框里输入「我猜」，就可以接着写。灰色提示只帮你起个头，按 Tab 接受，按 Esc 忽略。
+试着在聊天框里输入「我猜」。如果出现灰色提示，按 Tab 就能接着写，按 Esc 可以忽略。提示只帮你起个头，答案留给你想。
 
 > **首批共 10 人，每人累计最多使用 5 美元的 OpenAI API 额度。** 费用由我的免费赠额承担，你不用付款，也不用提供 API 密钥。
 >
 > 先做基础诊断。用 ChatGPT 登录后，第一次向 AI 教练发送消息才占名额。只登录或做诊断不占名额。
 >
-> **网页试学于 2026 年 12 月 29 日 00:00 停止调用 API。** 本期赠额在当天 16:22 到期，均为东京时间（UTC+9）。试学专用 API 密钥的到期日也是 12 月 29 日，平台未显示具体时刻。额度用完会提前停止。 为留出回复时间，提前 1 分钟停止接收新消息。
+> **网页试学于 2026 年 12 月 29 日 00:00 停止调用 API。** 本期赠额在当天 16:22 到期，均为东京时间（UTC+9）。试学专用 API 密钥的到期日也是 12 月 29 日，平台未显示具体时刻。额度用完会提前停止。为留出回复时间，提前 1 分钟停止接收新消息。
 
 名额和时限只适用于网页试学。你也可以[安装到自己的 Codex](#怎么开始)，按自己的节奏学下去。
 
