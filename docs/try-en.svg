@@ -1,58 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="234" viewBox="0 0 1104 234" role="img" aria-labelledby="title" lang="en">
-<title id="title">Why are the dogs meowing too? Try the 1-minute lab</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="270" viewBox="0 0 1104 270" role="img" aria-labelledby="banner-title" lang="en">
+<title id="banner-title">Can you stump the fox? Try it in a minute</title>
 <defs>
-  <pattern width="29" height="29" id="dots" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#98d4ad" opacity=".33"/></pattern>
-  <clipPath id="round"><rect width="1104" height="234" rx="22"/></clipPath>
+ <pattern width="24" height="24" id="banner-dots" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.35" fill="#bcecd1" opacity=".28"/></pattern>
+ <clipPath id="banner-round"><rect width="1104" height="270" rx="24"/></clipPath>
 </defs>
-<g clip-path="url(#round)">
-<rect width="1104" height="234" fill="#093f38"/>
-<path d="M728 234 Q778 68 931 34 Q1032 5 1104 -15V234" fill="#105449"/>
-<path d="M675 0h429v234H741z" fill="url(#dots)"/>
-<g transform="translate(741,57) rotate(-8 70 64) scale(1.65)">
-  <g stroke="#163F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path fill="#FFD4A0" d="M13 34Q10 18 13 9Q15 4 21 8L34 19Q44 16 54 19L67 8Q73 4 75 9Q78 18 75 34Q80 42 78 51C76 65 61 72 44 72S12 65 10 51Q8 42 13 34Z"/>
+<g clip-path="url(#banner-round)">
+ <rect width="1104" height="270" fill="#083f38"/>
+ <path fill="#11584e" d="M685 270C782 192 759 75 934 0H1104V270Z"/>
+ <path fill="url(#banner-dots)" d="M728 0H1104V270H680Q743 144 728 0Z"/>
+ <circle cx="928" cy="157" r="137" fill="#beeed6"/>
+ <g transform="translate(788 11) scale(1.17)"><g fill="none" stroke="#163F38" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse fill="#0B6557" opacity=".15" stroke="none" cx="120" cy="195" rx="94" ry="9"/>
+  <path fill="#F98638" d="M93 186C31 204 8 161 14 115Q27 129 46 130Q81 127 93 162Z"/>
+  <path fill="#D76431" stroke="none" d="M26 163Q49 184 80 165L90 185Q46 196 26 163Z"/>
+  <path fill="#FFF5DC" d="M14 115Q27 129 46 130L55 130L46 142L36 140L36 152L24 149L18 158Q10 139 14 115Z"/>
+  <path fill="#F78B39" d="M76 186Q62 180 66 161Q69 131 90 114H154Q176 133 180 165Q181 183 167 188Z"/>
+  <path fill="#FFF2D2" stroke="none" d="M87 182Q79 143 103 121H139Q162 143 158 182Z"/>
+  <path fill="#AF5333" d="M70 186Q69 176 85 175Q103 173 104 186Q105 196 86 196Q70 195 70 186ZM140 186Q140 173 158 175Q174 176 174 186Q173 196 157 196Q140 196 140 186Z"/>
+  <g transform="rotate(-4 120 82)">
+    <path fill="#FF9844" d="M58 71Q46 46 54 14Q56 7 63 10Q85 20 97 37L111 34L107 26Q117 24 126 33L135 26L135 35L145 37Q160 18 182 10Q189 7 190 16Q196 41 184 71Q196 77 202 88L190 91L197 98Q180 128 122 131Q68 131 45 100L53 92L41 89Q47 77 58 71Z"/>
     <g stroke="none">
-      <path fill="#EF906E" d="M18 30L17 14L29 23Q22 25 18 30ZM70 30L71 14L59 23Q66 25 70 30Z"/>
-      <path fill="#EAA364" d="M33 21L39 20Q40 37 33 21ZM41 19H47Q44 41 41 19ZM49 20L55 21Q48 37 49 20Z"/>
-      <path fill="#FFF3DC" d="M17 59Q25 51 31 51C37 51 37 45 44 45S51 51 57 51Q63 51 71 59Q63 70 44 70T17 59Z"/>
-      <path fill="#FA987B" d="M20 49a5 3 0 1 0 10 0a5 3 0 1 0-10 0M58 49a5 3 0 1 0 10 0a5 3 0 1 0-10 0"/>
-      <g fill="#163F38">
-        <ellipse cx="30" cy="41" rx="3.6" ry="4.7"/>
-        <ellipse cx="58" cy="41" rx="3.6" ry="4.7"/>
-        <path d="M40 48Q44 46 48 48Q48 50 44 53Q40 50 40 48Z"/>
-      </g>
-      <g fill="white">
-        <circle cx="31" cy="39.4" r="1.1"/>
-        <circle cx="59" cy="39.4" r="1.1"/>
-      </g>
+      <path fill="#974332" d="M53 35Q53 18 56 13Q57 10 62 12L79 22L66 23L66 30L59 29ZM168 22L183 12Q187 11 188 16L190 35L182 29L176 31L177 24Z"/>
+      <path fill="#F37058" d="M65 63Q59 47 64 30Q80 36 88 43Q73 50 65 63ZM177 63Q184 41 180 30Q164 37 156 44Q171 50 177 63Z"/>
+      <path fill="#FFF4DA" d="M45 88Q61 72 90 83Q117 95 122 92Q134 92 153 83Q180 72 199 87L187 91L194 98Q172 129 122 129Q70 128 48 100L56 91Z"/>
+      <path fill="#FFF8E7" d="M90 94Q120 87 152 94Q168 103 162 116Q125 136 81 116Q77 102 90 94Z"/>
+      <ellipse fill="#FF9A82" cx="77" cy="93" rx="12" ry="6"/>
+      <ellipse fill="#FF9A82" cx="164" cy="93" rx="12" ry="6"/>
+      <path fill="#163F38" d="M111 88C111 82 131 82 131 88Q128 96 121 96Q114 96 111 88Z"/>
+      <ellipse cx="118" cy="87" rx="3" ry="1.5" fill="white" opacity=".7"/>
+      <ellipse cx="92" cy="75" rx="8" ry="10" fill="#163F38"/>
+      <circle cx="94" cy="71" r="2.9" fill="white"/>
+      <circle cx="89" cy="79" r="1.5" fill="white"/>
     </g>
-    <path stroke-width="2.5" d="M44 51V54M35 54Q39 60 44 54Q49 60 53 54M18 49L3 46M18 54L5 57M70 49L85 46M70 54L83 57"/>
+    <path stroke="#FFF3DA" stroke-width="5.8" d="M83 55L91 53M148 53L155 55"/>
+    <path stroke-width="5.5" d="M142 78Q151 66 161 77"/>
+    <path fill="#F58773" stroke-width="3.3" d="M109 103Q119 98 132 103Q129 117 121 117Q112 116 109 103Z"/>
+    <path fill="#FFF8E7" stroke-width="3.7" d="M121 94V98M103 98Q110 108 121 98Q132 108 140 97"/>
   </g>
-</g><g transform="translate(912,53) rotate(8 70 64) scale(1.7)">
-  <g stroke="#163F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path fill="#CC8956" d="M31 16Q15 11 8 28C4 38 0 52 8 57Q14 61 24 52L31 16ZM57 16Q73 11 80 28C84 38 88 52 80 57Q74 61 64 52L57 16Z"/>
-    <path fill="#FFF0CF" d="M18 36C20 21 28 14 39 14L35 9Q42 7 47 13L52 9L53 15C64 17 69 24 70 36L74 48C79 64 61 71 44 71S9 64 14 48Z"/>
-    <g stroke="none">
-      <path fill="#EAB178" d="M56 17Q67 20 68 36L71 45C69 49 65 51 59 51C52 51 47 46 47 38Q47 25 56 17Z"/>
-      <path fill="#FFFBED" d="M23 62C24 54 30 47 37 46Q44 42 51 46C58 47 64 54 65 62Q61 69 44 69T23 62Z"/>
-      <path fill="#F19C7E" d="M20 49a4.5 3 0 1 0 9 0a4.5 3 0 1 0-9 0M59 49a4.5 3 0 1 0 9 0a4.5 3 0 1 0-9 0"/>
-      <g fill="#163F38">
-        <ellipse cx="30" cy="39" rx="3.6" ry="4.7"/>
-        <ellipse cx="58" cy="39" rx="3.6" ry="4.7"/>
-        <path d="M37 47C37 42 51 42 51 47Q51 51 44 54Q37 51 37 47Z"/>
-      </g>
-      <g fill="white">
-        <circle cx="31" cy="37.4" r="1.1"/>
-        <circle cx="59" cy="37.4" r="1.1"/>
-        <ellipse cx="42" cy="46" rx="2" ry="1"/>
-      </g>
+  <g transform="rotate(7 124 155)">
+    <rect x="72" y="124" width="105" height="66" rx="7" fill="#FFFEF7"/>
+    <path stroke="#A6CFC7" stroke-width="3.5" d="M88 136H100M88 177H102"/>
+    <path stroke="#099574" stroke-width="4.6" d="M152 139L158 145L166 134"/>
+    <g stroke="#EA5140" stroke-width="5.9" transform="translate(12 -2) skewX(-5)">
+      <path d="M94 152L101 145V168"/>
+      <ellipse cx="118" cy="156" rx="8" ry="12.3"/>
+      <ellipse cx="141" cy="156" rx="8" ry="12.3"/>
+      <path d="M113 179Q132 173 151 174" stroke-width="4.4"/>
     </g>
-    <path stroke-width="2.5" fill="#F49584" d="M38 57V61C38 70 50 70 50 61V57L44 55Z"/>
-    <path stroke-width="2.5" d="M44 52V55M33 54Q38 61 44 55Q50 61 55 54"/>
   </g>
-</g><path d="M905 18v27M892 31h26M724 147v20M714 157h20" stroke="#e8f9bd" stroke-width="5" stroke-linecap="round"/><g font-family="Arial, 'Hiragino Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif">
-<text x="48" y="86" font-size="37" font-weight="bold" fill="#fffef7">Why are the dogs meowing too?</text>
-<rect x="47" y="123" width="342" height="68" rx="34" fill="#e3f5b0"/>
-<path d="M79 146l19 11-19 11z" fill="#093f38"/>
-<text x="112" y="166" font-size="24" font-weight="bold" fill="#093f38">Try the 1-minute lab</text>
-</g></g></svg>
+  <path fill="#F48637" d="M63 161C53 149 68 132 82 139C95 146 78 170 63 161ZM181 172C197 162 184 143 170 148C154 153 166 178 181 172Z"/>
+  <path stroke-width="3" d="M77 145L72 151M171 155L175 161"/>
+  <g fill="#FFCA4B" stroke-width="3">
+    <path d="M24 40Q26 53 37 55Q26 57 24 70Q22 57 11 55Q22 53 24 40Z"/>
+    <path d="M214 112Q216 125 228 127Q216 129 214 142Q212 129 200 127Q212 125 214 112Z"/>
+  </g>
+  <path stroke="#129A81" stroke-width="4.6" d="M210 51L220 42M215 63L228 62"/>
+</g></g>
+ <g font-family="'Avenir Next', 'Segoe UI', Arial, sans-serif" font-weight="bold">
+  <text x="52" y="58" fill="#a9ecd1" font-size="24">Three correct answers. You write the fourth question.</text>
+  <text x="50" y="132" fill="#fffef7" font-size="56">Can you stump the fox?</text>
+  <rect x="50" y="171" width="310" height="63" rx="31.5" fill="#e0f9a9"/>
+  <path d="M80 191L99 202.5L80 214Z" fill="#083f38"/>
+  <text x="114" y="212" fill="#083f38" font-size="26">Try it in a minute</text>
+ </g>
+</g>
+</svg>
