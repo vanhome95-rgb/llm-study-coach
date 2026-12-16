@@ -1,73 +1,64 @@
+中文 · [日本語](README.ja.md) · [English](README.en.md)
+
 # LLM Study Coach · 大模型学习教练
 
 **一个好的 AI 教练，应该让你越来越不需要它。**
 
-用 Codex 学大语言模型，从第一个 Python 小项目，到训练、验证和解释自己的模型。你可以直接问答案，也可以让教练逐步收起提示，看看换了数据之后，自己还能完成哪一步。
+这是一个给 Codex 用的学习助手。你可以从几行 Python 开始，一步步学会训练和测试自己的语言模型。刚开始，教练会用小例子带你做。等你熟悉了，它会减少提示，让你自己想办法、写代码、找错误。
 
-[安装](#安装) · [选择学习方式](#选择学习方式) · [评测](evals/README.md) · [反馈](https://github.com/vanhome95-rgb/llm-study-coach/issues/new/choose) · [MIT](LICENSE)
+## 怎么开始？
 
-## 试试这道题
-
-> **你**　我写了求平均数的函数。`[2, 4, 6]` 算出来是 `4`，可以过了吗？
->
-> **教练**　这组算对了。不过，如果函数只是取中间那个数，也会得到 4。你能换一组数，让两种写法给出不同的答案吗？
->
-> **你**　`[1, 2, 9]`。中间是 2，平均数是 4。
->
-> **教练**　这次你自己找到了能区分两种写法的测试。把这组数交给你的函数，看看它实际返回什么。
-
-这是示例对话。教练会区分谁想出了测试、谁写了实现、谁运行了代码。等你熟悉一个项目后，它会试着只给目标，把拆解步骤也留给你。
-
-## 安装
-
-在 Codex 对话中发送这一行。
+**1. 安装。** 复制下面这行，发到 Codex 对话里。
 
 ```text
-$skill-installer 请从 https://github.com/vanhome95-rgb/llm-study-coach/tree/main/llm-study-coach 安装 llm-study-coach。如果已有同名技能，请保留现有版本并告诉我。
+$skill-installer 请从 https://github.com/vanhome95-rgb/llm-study-coach/tree/main/llm-study-coach 安装 llm-study-coach。如果已有同名技能，请保留原版并告诉我。
 ```
 
-也可以下载 [仓库 ZIP](https://github.com/vanhome95-rgb/llm-study-coach/archive/refs/heads/main.zip)，解压后将含有 `SKILL.md` 的整个 [llm-study-coach](llm-study-coach/) 子目录复制到学习项目的 `.agents/skills/` 下。两种安装方式选其一。如果已有同名技能，先核对版本和位置。未识别时重启 Codex。参见 [Codex Skills 文档](https://developers.openai.com/codex/skills/)。
-
-在专门的学习目录里打开新对话，告诉教练你的目标。没有基础也可以开始。
+**2. 上第一课。** 用 Codex 打开一个学习文件夹，新建对话，试着这样说。
 
 ```text
-$llm-study-coach 我会一点 Python，想自己训练一个小语言模型。先用一个小任务看看我会什么。
+$llm-study-coach 我会一点 Python，想自己训练一个小语言模型。先给我一个小任务，看看我能做到哪一步。
 ```
 
-## 选择学习方式
+**3. 下次接着学。** 打开同一个文件夹，发送 `$llm-study-coach 继续`。如果找不到技能，试着重启 Codex。
 
-两项设置可以自由组合。默认采用**平衡**节奏，**科研思维训练关闭**。
+<details>
+<summary>想手动安装？</summary>
 
-| 你可以说 | 教练会怎样做 |
+下载 [ZIP 文件](https://github.com/vanhome95-rgb/llm-study-coach/archive/refs/heads/main.zip) 并解压。找到里面含有 `SKILL.md` 的 [llm-study-coach 文件夹](llm-study-coach/)，把整个文件夹放到学习项目的 `.agents/skills/` 下。两种安装方法选一种即可。已有同名技能时先核对版本，避免覆盖。[查看 Codex 的说明](https://developers.openai.com/codex/skills/)
+
+</details>
+
+## 上课时是什么样？
+
+> **你**　我写了个算平均数的函数。输入 `[2, 4, 6]`，算出来是 4。这样就对了吗？
+>
+> **教练**　这组算对了。可要是程序只取中间那个数，也会得到 4。你能想一组数，让两种算法得出不同的结果吗？
+>
+> **你**　`[1, 2, 9]`。平均数是 4，中间那个数是 2。
+>
+> **教练**　对。现在用这组数试试你的函数，看看它返回什么。
+
+在这个例子里，你已经会自己设计测试了。函数写得对不对，还得看它跑出来的结果。想直接看答案，随时可以问。
+
+## 想快一点，还是想讲透？
+
+| 你可以这样说 | 教练会怎么做 |
 | --- | --- |
-| 以后主线优先 | 先解决阻塞和正确性问题，非关键细节用到再查 |
-| 以后用平衡节奏 | 结合项目讲清当下原理，再做一个小检查 |
-| 以后深入理解 | 顺着你的追问讲推导、边界和反例，记住回到项目的位置 |
-| 以后开启科研思维训练 | 在合适的练习里，把预测、对照或解释异常结果交给你 |
-| 关闭科研训练，节奏不变 | 停止额外的科研练习，保留必要的代码和数据检查 |
-| 只在这道题深入讲一次 | 本题结束后恢复原来的节奏 |
+| 以后主线优先 | 先解决卡住你的问题，其他细节用到再查 |
+| 以后用平衡节奏（默认） | 边做边讲，再用一个小问题看看你理解了多少 |
+| 以后深入理解 | 顺着你感兴趣的地方讲下去，比如公式是怎么来的，什么时候会失效 |
 
-说“以后”可以保留偏好，临时选择只管指定范围。任何节奏都可以直接要求讲解、暂停或看答案。研究项目选修，学到能独立微调或完成某个应用也可以是终点。
+**科研训练默认关闭**，和学习节奏分开设置。比如你想试试不同的学习率，可以说“这次开启科研训练”。教练会先让你猜猜结果，想想怎么比才公平。练习结束后，设置自动恢复。说“以后都开”就能保留这个选择，也可以随时说“关掉科研训练”。
 
-## 下一次从哪里继续
+## 怎么看进度？
 
-在同一学习目录里说 `$llm-study-coach 继续`。教练先找上次留下的问题，再把复习放进相关项目。没有后台提醒，也不用补一串过期作业。
+问一句“我现在能独立做什么？”，教练会用一张表告诉你，哪些是你自己做的，哪一步用过提示，下次可以怎么练。
 
-说“看看我的能力表”，你会得到类似下面的记录。
+进度通常保存在学习文件夹的 `outputs/LLM-study-record.txt` 里。已有旧版中文记录时会沿用。换电脑时记得带上记录和练习文件。只想聊聊，可以说“这次别写文件”。
 
-| 能力 | 已独立的部分 | 得到的帮助或待验项 | 证据与下次复用 |
-| --- | --- | --- | --- |
-| 检查均值函数 | 设计能暴露错误的输入 | 实现还没验证 | 换一批数据再测 |
-| 画损失曲线 | 选出要看的区间 | 横轴起点得到提示 | 下次只保留后半程记录，自己标轮次 |
+## 遇到问题？
 
-学习进度默认写在学习目录的 `outputs/LLM-study-record.txt`，已有旧版中文档案时沿用。可以说“这次只聊，不写文件”。换设备时自行带上档案和相关作品。请勿把个人档案、私有代码、密钥或真实对话提交到公开仓库。
+欢迎到 [GitHub Issues](https://github.com/vanhome95-rgb/llm-study-coach/issues/new/choose) 说说你问了什么、教练怎么答、你希望它怎么改。请用编的例子，别贴个人档案、真实对话、私有代码或密钥。维护者会先看反馈，再决定怎么改。
 
-## 反馈与维护
-
-欢迎通过 [GitHub Issues](https://github.com/vanhome95-rgb/llm-study-coach/issues/new/choose) 描述最小例子，例如“我只要求这道题深入讲，下一次还是改了节奏”。请用虚构数据说明你说了什么、教练做了什么、你希望怎样改。
-
-维护者先阅读反馈，再讨论是否调整教学规则。不会因一条反馈自动修改或发布版本。想验证某次改动，可以用 [10 个行为评测场景](evals/README.md) 复测。模型的实际表现可能有差异，欢迎报告未通过的场景。
-
-## In English
-
-A project-based Codex skill for learning how language models work. It gradually hands planning, implementation and testing back to the learner. Choose a project-first, balanced or in-depth pace. Research practice is opt-in. For English instruction, try `$llm-study-coach Teach me in English. Start with one small Python task.`
+[查看 10 个教学测试](evals/README.md) · [MIT 许可证](LICENSE)
